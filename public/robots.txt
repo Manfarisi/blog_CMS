@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /articles
+Disallow: /categories
+Disallow: /tags
+Disallow: /comments
+Disallow: /users
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+
+Sitemap: https://domain-kamu-nanti.com/sitemap.xml
