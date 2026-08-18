@@ -161,3 +161,14 @@ resources/js/
 | Kelola kategori & tags | ✅ | ❌ |
 | Kelola user | ✅ | ❌ |
 | Moderasi komentar | ✅ | ✅ |
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/67724b15-f385-4ce2-9e50-d54d8e5a3f4a" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6f2c932f-8599-4ee6-8a03-ce7e88848eb1" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/fcd7199b-939d-4477-a262-9281fd4ef353" />
+
+Admin Section
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7fe9fc38-28a0-4b1b-9888-9c0132e052b5" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2f3d9893-5500-4437-a14d-1a28a8cac9bd" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f853cc11-e252-4648-abde-c55d1604a895" />
+
